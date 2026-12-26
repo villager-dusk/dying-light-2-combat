@@ -1,0 +1,6 @@
+{
+  "parent": "dyinglight2_execution:item/handling/long",
+  "textures": {
+    "layer0": "dyinglight2_execution:item/stone_longsword"
+  }
+}

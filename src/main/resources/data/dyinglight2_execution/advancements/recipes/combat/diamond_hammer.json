@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "material": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:diamond"
+            ]
+          }
+        ]
+      }
+    },
+    "known": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "dyinglight2_execution:diamond_hammer"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "material",
+      "known"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dyinglight2_execution:diamond_hammer"
+    ]
+  },
+  "sends_telemetry_event": false
+}

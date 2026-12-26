@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "endofdays:endofdays_evo_l1_zombie", "required": false }
+  ]
+}

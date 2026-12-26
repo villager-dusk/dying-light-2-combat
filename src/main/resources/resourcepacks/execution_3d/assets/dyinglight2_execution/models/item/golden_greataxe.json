@@ -1,0 +1,6 @@
+{
+  "parent": "dyinglight2_execution:item/solid/greataxe",
+  "textures": {
+    "all": "dyinglight2_execution:item/forged/golden"
+  }
+}

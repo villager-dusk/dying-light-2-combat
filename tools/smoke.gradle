@@ -1,0 +1,12 @@
+// Opt-in only. Keep the smoke harness and its saves out of normal client runs and release jars.
+allprojects {
+    afterEvaluate { project ->
+        if (gradle.startParameter.taskNames == ['runClient']) {
+            project.sourceSets.main.java.srcDir(project.file('tools/smoke'))
+            project.tasks.matching { it.name == 'runClient' }.configureEach {
+                environment 'DL2_SMOKE', project.file('build/vanilla-smoke').absolutePath
+                args '--width', '1280', '--height', '800'
+            }
+        }
+    }
+}

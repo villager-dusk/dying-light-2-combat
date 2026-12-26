@@ -1,0 +1,6 @@
+{
+  "parent": "dyinglight2_execution:item/handling/heavy",
+  "textures": {
+    "layer0": "dyinglight2_execution:item/iron_greataxe"
+  }
+}

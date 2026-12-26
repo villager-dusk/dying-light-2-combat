@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "mods.dyinglight2execution.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["AttackIndicatorMixin", "LivingRendererMixin", "TorsoArmorMixin", "CorpseRenderMixin", "DeathParticlesMixin", "LocalPlayerMovementMixin",
+             "PhysicsModMixin", "WeaponStainsMixin", "SleeveStainsMixin", "GeoBoneAccess", "GeoRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

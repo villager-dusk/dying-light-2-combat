@@ -1,0 +1,6 @@
+{
+  "parent": "dyinglight2_execution:item/handling/standard",
+  "textures": {
+    "layer0": "dyinglight2_execution:item/diamond_mace"
+  }
+}

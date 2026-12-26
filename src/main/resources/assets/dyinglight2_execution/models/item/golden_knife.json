@@ -1,0 +1,6 @@
+{
+  "parent": "dyinglight2_execution:item/handling/small",
+  "textures": {
+    "layer0": "dyinglight2_execution:item/golden_knife"
+  }
+}

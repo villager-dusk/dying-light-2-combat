@@ -1,0 +1,6 @@
+{
+  "parent": "dyinglight2_execution:item/solid/longsword",
+  "textures": {
+    "all": "dyinglight2_execution:item/forged/stone"
+  }
+}

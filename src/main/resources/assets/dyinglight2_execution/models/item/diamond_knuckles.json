@@ -1,0 +1,6 @@
+{
+  "parent": "dyinglight2_execution:item/handling/fist",
+  "textures": {
+    "layer0": "dyinglight2_execution:item/diamond_knuckles"
+  }
+}
